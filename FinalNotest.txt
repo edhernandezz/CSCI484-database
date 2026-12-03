@@ -1,0 +1,95 @@
+The final is at 8:00am on Thursday Dec 10th 2026
+33% Points will be from mutiple choice
+    25 questions
+67% Code reading and writing 
+    2-3 questions but they could have 2-3 different parts
+
+Emphasis is on SQL and Databases, not Python.
+The test is designed so that the majority of students can complete in 100 minutes
+
+The final is comprehensive, meaning all content discussed during the semester is fair game.
+Questins about TKinter and Matpltlib could be part but not where most points will reside.
+
+Topics:
+    Text data files
+        Why might you read/write them using python and not use a Database or spreadsheet?
+        Quick and easy.
+        Only doing it once.
+        csv reader
+    Spreadsheets
+        Why might you use a spreadsheet instead of a text file or Database?
+        Many request for processing data can be done in Spreadsheets.
+            Average of some data.
+            StdDev of some data.
+        Where does it not work
+            Joining of tables.
+            VLookup is not as powerful as join in SQL
+    Databases themselves
+        Theoretical foundation
+            Relational algebra
+                Algebra is a (collection of values) and function that operate on those values.
+                Relation is just related values. First name, Last name, SSN, ...
+                Relation ~ Table ~ spreadsheet that enforces types
+        Engineering design aspect
+            - Key is a single column or collection of columns that uniquely identify the rest of the record/row
+                Canidate Key is the any Key that is possible
+                Primary key is the key that was chosen for this particular table/relationship
+                Frequently it is an autoincrement integer (internal)
+                    Otherwise it tends to be a GUUID (Generate Unique Indetifier) (extenal)
+                Foreign are keys into another table from the current table.
+            - First normal Form
+                Single value per cell
+            - Second normal Form
+                First normal form
+                Primary key indicate the rest of the records
+                    SSN -> First name, Last name, Address, ... 
+            - Third normal Form
+                No other "smaller" table is in the this table
+                Its about the "Key and nothing about the key"
+            - Other normal forms but most people do not worry about it in most cases
+        Meta date functions
+            Data about the data
+               Create table <table name> (<column name> type, ...)
+                    types 
+                        Int, text, float, timestamp, serial (auto increment)
+    CRUD
+        Fundamental activities people want to do with a cloud based dataset.
+        Create
+            SQL Insert
+            Know how to write examples
+                insert into <table> (column names, ...) values (value, value value, ...);
+                No where clauses on insert
+                + you can use a select query inside of an insert query
+        Retrieve
+            SQL Select 
+                Select * from <table> where <some condition is true>
+                Joing tables often happens in selects.
+                    use the <table1> join <table2> on <idTable1>
+        Update
+            SQL Update
+                Update <table> set <column> = <value> , <column> = <value... where <some condition is true>
+        Delete
+            SQL Delete
+                delete from <table name> where some condition is true>
+                    Delete should always have a wher clause.
+            
+
+    SQL 
+        This is the "Natural language computing" from the 1960's 
+            I don't have to write Red-Black Tree code or hastables, record storage on disk.
+        But it is "English Language" version of Relational Algebra
+    Tkinter
+        It allows you to write GUI's in python
+            You have to write code to make the interface
+            Python use of Lambda
+    Matplotlib 
+        It allows you to create graphs and charts.
+            Scatter plots and Histograms
+    Pyscopg2
+        Specific SQL driver for postgres
+
+    PSQL
+        -user 
+        -database
+        -host (machine) 
+        -password
